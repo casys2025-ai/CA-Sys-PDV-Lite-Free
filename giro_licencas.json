@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em": "2026-11-29T15:53:39.194862",
+  "gerado_em": "2026-11-29T16:10:26.461451",
   "licencas": {
     "d0e89dbe60614ba4ea8519159ebfb6d1f645decf7a03198c0c1d4c61d2c25b12": {
       "plano": "Vitalícia",
@@ -12,7 +12,7 @@
       "plano": "Mensal",
       "validade": "01/12/2026",
       "status": "Ativa",
-      "nuvem_ativa": false
+      "nuvem_ativa": true
     },
     "c59ad41ece0b4af61c7fa7552fb41d542b453eb35e69f5fea290172b4031a7a1": {
       "plano": "Anual",
