@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em": "2026-12-21T12:45:24.943861",
+  "gerado_em": "2026-12-22T17:20:30.455466",
   "licencas": {
     "d0e89dbe60614ba4ea8519159ebfb6d1f645decf7a03198c0c1d4c61d2c25b12": {
       "plano": "Vitalícia",
@@ -24,8 +24,8 @@
       "nuvem_epoca": ""
     },
     "faeaaf3af6a0a8600b4e4a8d2b0be49767845c0684280b563080fb1267699766": {
-      "plano": "Vitalícia",
-      "validade": "",
+      "plano": "Anual",
+      "validade": "22/12/2027",
       "status": "Ativa",
       "nuvem_ativa": false,
       "nuvem_epoca": ""
